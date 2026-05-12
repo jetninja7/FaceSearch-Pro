@@ -1,0 +1,49 @@
+# Docker-related files and directories
+.dockerignore
+.docker
+
+# Version control
+.git
+.gitignore
+.github
+
+# Dependencies and caches
+node_modules
+__pycache__
+*.pyc
+.pytest_cache
+.coverage
+htmlcov
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# IDE and editor config
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build and dist
+dist
+build
+*.egg-info
+.next
+out
+
+# Temporary files
+tmp
+temp
+*.tmp
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
